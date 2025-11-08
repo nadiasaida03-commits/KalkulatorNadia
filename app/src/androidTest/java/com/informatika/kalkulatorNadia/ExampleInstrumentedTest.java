@@ -1,4 +1,4 @@
-package com.informatika.kalkulatordeny;
+package com.informatika.kalkulatorNadia;
 
 import android.content.Context;
 

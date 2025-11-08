@@ -1,4 +1,4 @@
-package com.informatika.kalkulatordeny;
+package com.informatika.kalkulatorNadia;
 
 import androidx.annotation.RequiresApi;
 import androidx.appcompat.app.AppCompatActivity;

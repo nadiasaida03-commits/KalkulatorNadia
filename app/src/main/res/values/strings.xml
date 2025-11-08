@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">kalkulatordeny</string>
+    <string name="app_name">kalkulatorNadia</string>
     <string-array name="operator_array">
         <item>+</item>
         <item>-</item>
